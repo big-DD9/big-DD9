@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Solomon Oino Ndege 👋
 
-<!--
-**big-DD9/big-DD9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend-focused Software Developer passionate about building API-driven systems and solving real-world problems.
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+- **Languages:** Python (Primary), Java (Working Knowledge)
+- **Backend:** Flask, REST API Design, API Integration
+- **Databases:** MySQL, Relational Database Design
+- **Concepts:** Clean Code, Debugging, Backend Architecture
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Work
+### AI Content Assistant (Backend Application)
+- Built RESTful backend using Flask
+- Integrated third-party AI APIs
+- Structured modular application logic
+- Managed relational database interactions
+
+## 📈 Currently Growing In
+- Java backend systems
+- Cloud & backend architecture
+- Scalable application design
+
+## 📫 Contact
+- Email: ndegesolomon9@gmail.com
+- GitHub: https://github.com/big-DD9
